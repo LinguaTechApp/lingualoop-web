@@ -45,7 +45,7 @@ const en: Dict = {
       {
         lead: 'Pick a scene.',
         text: 'Order at a restaurant, introduce yourself at a job interview or talk about your day. Each scene has clear tasks to complete.',
-        alt: 'A conversation in Fluo: a restaurant scene with the tutor and its tasks'
+        alt: 'Fluo: the scene “The New Neighbor”, with its topic, length and tutor, ready to start'
       },
       {
         lead: 'Speak or type, your choice.',

@@ -3,17 +3,15 @@ import SectionLabel from './SectionLabel.astro';
 import PhoneFrame from './PhoneFrame.astro';
 import { getLocaleFromUrl, useTranslations } from '../i18n';
 
-// Draft screens (540×1199, no system bars): Android 1.5.7 captures for steps
-// 1–2; step 3 is the R97 feedback sheet (B2), cropped to start at «LO QUE
-// DIJISTE» and padded top and bottom (half each) with the sheet's flat
-// background, so the content sits centred in the phone.
-const shots = [
-  '/assets/optimized/r43-escena.jpg',
-  '/assets/optimized/r43-responder.jpg',
-  '/assets/optimized/r43-feedback.jpg'
-];
+// Screens in the page's language (540×1199, no system bars), from the Android
+// screen generator, 1.5.25 (lingualoop-marketing/docs/aso/store-frames-2026-12/
+// caps/landing/). The feedback sheet is cropped to start at «LO QUE DIJISTE» and
+// padded top and bottom (half each) with the sheet's flat background, so the
+// content sits centred in the phone.
+const locale = getLocaleFromUrl(Astro.url);
+const shots = ['escena', 'responder', 'feedback'].map((name) => `/assets/optimized/${name}-${locale}.jpg`);
 
-const t = useTranslations(getLocaleFromUrl(Astro.url));
+const t = useTranslations(locale);
 const c = t('conversation');
 const steps = c.steps.map((step, i) => ({ ...step, src: shots[i], number: i + 1 }));
 ---

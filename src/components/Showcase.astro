@@ -9,7 +9,7 @@ interface Props {
   label: string;
   title: string;
   text: string;
-  /** Two screens, same size (540×1102 draft captures without system bars). */
+  /** Two screens, same size (540×1199 captures without system bars). */
   shots: [string, string];
   alts: [string, string];
   /** Screens on the left on desktop. */
@@ -33,7 +33,7 @@ const { id, label, title, text, shots, alts, reverse = false, tint = 'blue' } = 
       <div class="show__glow" aria-hidden="true"></div>
       {shots.map((src, i) => (
         <div class={`show__phone show__phone--${i + 1}`}>
-          <PhoneFrame ratio="540 / 1102" src={src} alt={alts[i]} width={540} height={1102} />
+          <PhoneFrame ratio="540 / 1199" src={src} alt={alts[i]} width={540} height={1199} />
         </div>
       ))}
     </div>

@@ -2,7 +2,8 @@
 import Showcase from './Showcase.astro';
 import { getLocaleFromUrl, useTranslations } from '../i18n';
 
-const t = useTranslations(getLocaleFromUrl(Astro.url));
+const locale = getLocaleFromUrl(Astro.url);
+const t = useTranslations(locale);
 const p = t('plan');
 ---
 
@@ -11,7 +12,7 @@ const p = t('plan');
   label={p.label}
   title={p.title}
   text={p.text}
-  shots={['/assets/optimized/r43-plan.jpg', '/assets/optimized/r43-inicio.jpg']}
+  shots={[`/assets/optimized/plan-${locale}.jpg`, `/assets/optimized/inicio-${locale}.jpg`]}
   alts={p.alts}
   reverse
   tint="violet"

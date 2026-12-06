@@ -45,7 +45,7 @@ const ptBR: Dict = {
       {
         lead: 'Escolha uma cena.',
         text: 'Peça num restaurante, apresente-se numa entrevista ou conte como foi seu dia. Cada cena tem tarefas claras para cumprir.',
-        alt: 'Conversa no Fluo: uma cena num restaurante, com o tutor e as tarefas'
+        alt: 'Fluo: o cenário «O novo vizinho», com tema, duração e tutor, pronto para começar'
       },
       {
         lead: 'Fale ou escreva, como preferir.',

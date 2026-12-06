@@ -45,7 +45,7 @@ const es: Dict = {
       {
         lead: 'Elige una escena.',
         text: 'Pide en un restaurante, preséntate en una entrevista o cuenta cómo fue tu día. Cada escena tiene tareas claras para cumplir.',
-        alt: 'Conversación en Fluo: una escena en un restaurante, con el tutor y las tareas'
+        alt: 'Fluo: la escena «El nuevo vecino», con su tema, duración y tutor, lista para empezar'
       },
       {
         lead: 'Habla o escribe, como prefieras.',

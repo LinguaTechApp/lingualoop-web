@@ -2,7 +2,8 @@
 import Showcase from './Showcase.astro';
 import { getLocaleFromUrl, useTranslations } from '../i18n';
 
-const t = useTranslations(getLocaleFromUrl(Astro.url));
+const locale = getLocaleFromUrl(Astro.url);
+const t = useTranslations(locale);
 const l = t('lessons');
 ---
 
@@ -11,7 +12,7 @@ const l = t('lessons');
   label={l.label}
   title={l.title}
   text={l.text}
-  shots={['/assets/optimized/r43-leccion.jpg', '/assets/optimized/r43-leccion-completa.jpg']}
+  shots={[`/assets/optimized/leccion-${locale}.jpg`, `/assets/optimized/leccion-completa-${locale}.jpg`]}
   alts={l.alts}
 >
   <ul class="tags" role="list">
