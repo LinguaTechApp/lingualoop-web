@@ -158,6 +158,10 @@ const ptBR: Dict = {
   storeBadges: {
     appStoreLabel: 'Baixe na',
     googlePlayLabel: 'DISPONÍVEL NO'
+  },
+
+  rating: {
+    onGooglePlay: 'no Google Play'
   }
 };
 

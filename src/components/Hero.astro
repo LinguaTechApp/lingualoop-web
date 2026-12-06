@@ -1,5 +1,6 @@
 ---
 import StoreBadges from './StoreBadges.astro';
+import PlayRating from './PlayRating.astro';
 import { getLocaleFromUrl, useTranslations } from '../i18n';
 
 const t = useTranslations(getLocaleFromUrl(Astro.url));
@@ -20,6 +21,8 @@ const hero = t('hero');
       <div class="hero__ctas">
         <StoreBadges variant="hero" />
       </div>
+
+      <PlayRating />
 
       <ul class="hero__trust" role="list">
         {hero.trust.map((item) => (

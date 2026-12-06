@@ -135,6 +135,11 @@ export interface StoreBadgesCopy {
   googlePlayLabel: string;
 }
 
+export interface RatingCopy {
+  /** Follows the rating number: «4,8 en Google Play». The number comes from src/rating.ts. */
+  onGooglePlay: string;
+}
+
 export interface Dict {
   seo: SeoCopy;
   nav: NavCopy;
@@ -147,4 +152,5 @@ export interface Dict {
   cta: CtaCopy;
   footer: FooterCopy;
   storeBadges: StoreBadgesCopy;
+  rating: RatingCopy;
 }

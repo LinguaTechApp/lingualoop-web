@@ -158,6 +158,10 @@ const es: Dict = {
   storeBadges: {
     appStoreLabel: 'Descárgalo en el',
     googlePlayLabel: 'DISPONIBLE EN'
+  },
+
+  rating: {
+    onGooglePlay: 'en Google Play'
   }
 };
 
