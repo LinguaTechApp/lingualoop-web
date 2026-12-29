@@ -38,6 +38,16 @@
     { "source": "/fr/:path*", "destination": "/", "statusCode": 301 },
     { "source": "/it", "destination": "/", "statusCode": 301 },
     { "source": "/it/", "destination": "/", "statusCode": 301 },
-    { "source": "/it/:path*", "destination": "/", "statusCode": 301 }
+    { "source": "/it/:path*", "destination": "/", "statusCode": 301 },
+    { "source": "/tiktok(/?)", "has": [{ "type": "header", "key": "user-agent", "value": ".*Android.*" }], "destination": "https://play.google.com/store/apps/details?id=app.linguatech.lingualoop&referrer=utm_source%3Dtiktok-es%26utm_medium%3Dsocial", "statusCode": 302 },
+    { "source": "/instagram(/?)", "has": [{ "type": "header", "key": "user-agent", "value": ".*Android.*" }], "destination": "https://play.google.com/store/apps/details?id=app.linguatech.lingualoop&referrer=utm_source%3Dinstagram-es%26utm_medium%3Dsocial", "statusCode": 302 },
+    { "source": "/youtube(/?)", "has": [{ "type": "header", "key": "user-agent", "value": ".*Android.*" }], "destination": "https://play.google.com/store/apps/details?id=app.linguatech.lingualoop&referrer=utm_source%3Dyoutube-es%26utm_medium%3Dsocial", "statusCode": 302 },
+    { "source": "/br/tiktok(/?)", "has": [{ "type": "header", "key": "user-agent", "value": ".*Android.*" }], "destination": "https://play.google.com/store/apps/details?id=app.linguatech.lingualoop&referrer=utm_source%3Dtiktok-br%26utm_medium%3Dsocial", "statusCode": 302 },
+    { "source": "/br/instagram(/?)", "has": [{ "type": "header", "key": "user-agent", "value": ".*Android.*" }], "destination": "https://play.google.com/store/apps/details?id=app.linguatech.lingualoop&referrer=utm_source%3Dinstagram-br%26utm_medium%3Dsocial", "statusCode": 302 },
+    { "source": "/br/youtube(/?)", "has": [{ "type": "header", "key": "user-agent", "value": ".*Android.*" }], "destination": "https://play.google.com/store/apps/details?id=app.linguatech.lingualoop&referrer=utm_source%3Dyoutube-br%26utm_medium%3Dsocial", "statusCode": 302 },
+    { "source": "/(tiktok|instagram|youtube)(/?)", "has": [{ "type": "header", "key": "user-agent", "value": ".*iPhone.*" }], "destination": "https://apps.apple.com/app/id6746905239", "statusCode": 302 },
+    { "source": "/br/(tiktok|instagram|youtube)(/?)", "has": [{ "type": "header", "key": "user-agent", "value": ".*iPhone.*" }], "destination": "https://apps.apple.com/app/id6746905239", "statusCode": 302 },
+    { "source": "/br/(tiktok|instagram|youtube)(/?)", "destination": "/pt-br/", "statusCode": 302 },
+    { "source": "/(tiktok|instagram|youtube)(/?)", "destination": "/es/", "statusCode": 302 }
   ]
 }
